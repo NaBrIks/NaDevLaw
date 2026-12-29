@@ -1,0 +1,31 @@
+# Базовый .editorconfig для проектов (см. 02_Code_And_Quality / 09_Automatable_Guards)
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 4
+
+[*.{cmd,bat}]
+end_of_line = crlf
+charset = utf-8
+
+[*.{cs,razor}]
+indent_size = 4
+dotnet_sort_system_directives_first = true
+# Не отключать nullable и базовые предупреждения
+dotnet_analyzer_diagnostic.category-Style.severity = suggestion
+
+[*.{css,scss,js,mjs,ts,json,yaml,yml}]
+indent_size = 2
+
+[*.md]
+trim_trailing_whitespace = false
+charset = utf-8
+
+[*.{sln,slnx,csproj,props,targets,xml,config,resx}]
+indent_size = 2
+charset = utf-8

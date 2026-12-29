@@ -1,0 +1,21 @@
+<!-- Шаблон Directory.Build.props для новых .NET-решений (STACK-01, QUAL-03, CODE-01) -->
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AnalysisLevel>latest-recommended</AnalysisLevel>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <!-- Запрет NoWarn ради зелёной сборки: чини причину, а не глуши предупреждение -->
+  </PropertyGroup>
+
+  <!-- Единая точка контроля запрещённых пакетов -->
+  <Target Name="RejectBannedPackages" BeforeTargets="Restore;CollectPackageReferences">
+    <Error Condition="'%(PackageReference.Identity)' == 'Microsoft.EntityFrameworkCore' Or $([System.String]::Copy('%(PackageReference.Identity)').StartsWith('Microsoft.EntityFrameworkCore.'))"
+           Text="Запрещён EF Core (STACK-03 / DATA-05). Используйте DevExpress XPO в отдельной сборке *.XPO." />
+    <Error Condition="$([System.String]::Copy('%(PackageReference.Identity)').Contains('Components.WebAssembly'))"
+           Text="Запрещён Blazor WASM (STACK-02). Используйте только Blazor Interactive Server." />
+  </Target>
+</Project>
