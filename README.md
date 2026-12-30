@@ -1,6 +1,9 @@
 # NaDevLaw — Инженерная конституция разработки
 
-Обобщённый свод обязательных архитектурных правил, ограничений, паттернов и механических проверок для людей и ИИ-агентов. Не содержит привязок к конкретному компьютеру, личным устройствам или корпоративной сети.
+> **English summary:** Practical engineering constitution and mechanical checks for developers and AI agents: 18 core invariants (`00_CORE_INVARIANTS.md`), 8 domain rulebooks (`01_..08_`), and automated validation (`09_Automatable_Guards/check-standards.py`).
+> **Authoritative language: Russian.** This repository is an intentional single-file `README.md` exception: the rules text itself is the product, so it is maintained strictly in Russian as the single source of truth; AI agents consume it directly without duplicate translations.
+
+Обобщённый свод обязательных архитектурных правил, ограничений, паттернов и механических проверок для людей и ИИ-агентов.
 
 ![NaDevLaw — порядок и механические проверки против Quick & Dirty](docs/images/nadevlaw-cover.jpg)
 
@@ -8,7 +11,7 @@
 
 Репозиторий следует правилу разделения `<Project>` и `<Project>.<Роль>`:
 1. **`NaDevLaw`** *(этот репозиторий)* — универсальная конституция (одинакова на любой машине и в открытых проектах).
-2. **`NaDevLaw.Local`** *(отдельный приватный контур на машине)* — конкретные локальные пути, занятые порты, личные устройства и корпоративные хосты.
+2. **`NaDevLaw.Local`** *(опциональный локальный слой окружения)* — параметры конкретной рабочей станции (локальные пути, порты, стенды).
 3. **`NaDevLaw.AuditHistory`** *(внешний архив вне рабочего репозитория)* — исторические срезы аудитов переписок и скрипты ревизий.
 
 ## Карта доменов (что и когда обязан прочитать агент)
