@@ -26,7 +26,7 @@
 | [06_Infra_Deploy_And_Ops/](06_Infra_Deploy_And_Ops/README.md) | Деплой, IIS, Kestrel, Docker, порты, SSH | Локальный запрет `443`, общий IIS/SNI, Docker `bip`, защита прода |
 | [07_Hardware_Embedded_And_CAD/](07_Hardware_Embedded_And_CAD/README.md) | ESP32, Android/ADB, USB, CAD | MAC/чип до прошивки, `app/OTA`, эмулятор вместо телефона, USB-таблица, CAD/FDM |
 | [08_Data_SQL_And_XPO/](08_Data_SQL_And_XPO/README.md) | Базы данных, XPO, XAF Security, SQL-запросы и доки | `*.XPO`, `Oid`, без JSON-свалок, XAF без AD-групп, смены и взвешенные `%` |
-| [09_Automatable_Guards/](09_Automatable_Guards/README.md) | Подключение CI, `.editorconfig`, проверка проектов | `.editorconfig`, `Directory.Build.props.template`, `check-standards.py` |
+| [09_Automatable_Guards/](09_Automatable_Guards/README.md) | Подключение CI, `.editorconfig`, проверка проектов | `.editorconfig`, `Directory.Build.props.template`, `tools/check-project.py`, `tools/check-constitution.py` |
 
 ## Подключение к новому проекту
 
@@ -67,7 +67,7 @@ This repository follows the `<Project>` / `<Project>.<Role>` separation pattern:
 | [06_Infra_Deploy_And_Ops/](06_Infra_Deploy_And_Ops/README.md) | Deployment, IIS, Kestrel, Docker, ports, SSH | Local port `443` ban, shared IIS/SNI, Docker `bip`, production safety |
 | [07_Hardware_Embedded_And_CAD/](07_Hardware_Embedded_And_CAD/README.md) | ESP32, Android/ADB, USB, CAD | Chip/MAC check before flashing, `app/OTA`, emulator instead of phone, USB table, CAD/FDM |
 | [08_Data_SQL_And_XPO/](08_Data_SQL_And_XPO/README.md) | Databases, XPO, XAF Security, SQL queries and docs | `*.XPO`, `Oid`, no JSON dumps, XAF without AD groups, shifts and weighted `%` |
-| [09_Automatable_Guards/](09_Automatable_Guards/README.md) | CI setup, `.editorconfig`, project checks | `.editorconfig`, `Directory.Build.props.template`, `check-standards.py` |
+| [09_Automatable_Guards/](09_Automatable_Guards/README.md) | CI setup, `.editorconfig`, project checks | `.editorconfig`, `Directory.Build.props.template`, `tools/check-project.py`, `tools/check-constitution.py` |
 
 ### Adopting in a New Project
 
