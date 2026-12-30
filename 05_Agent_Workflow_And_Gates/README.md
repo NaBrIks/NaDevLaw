@@ -5,4 +5,4 @@
 ## Файлы домена
 
 - [01_SCOPE_BOUNDARIES_AND_DIALOG.md](01_SCOPE_BOUNDARIES_AND_DIALOG.md) — строгий скоуп, разделение вопросов и правок, границы проекта/чата, линейные инструкции для субагентов, компактный `AGENTS.md`, русский язык и даты `yyyy.MM.dd`.
-- [02_GIT_TOOLS_AND_VERIFICATION_GATES.md](02_GIT_TOOLS_AND_VERIFICATION_GATES.md) — живая приёмка вместо `HTTP 200`, диагностика по коду/логам/git, штатные API/MCP (`Roslyn`), `Write/Edit` вместо shell, дисциплина Git, защита личных устройств, запрет самодельных Python-загрузчиков.
+- [02_GIT_TOOLS_AND_VERIFICATION_GATES.md](02_GIT_TOOLS_AND_VERIFICATION_GATES.md) — живая приёмка вместо `HTTP 200`, диагностика по коду/логам/git, штатные API/MCP (`Roslyn`), `Write/Edit` вместо shell, дисциплина Git, защита личных устройств, контракты рантайма агентов.
